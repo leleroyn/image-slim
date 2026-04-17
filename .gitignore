@@ -1,0 +1,5 @@
+/.opencode
+/target
+/openspec
+*.pdb
+.DS_Store
