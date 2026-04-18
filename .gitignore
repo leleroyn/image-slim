@@ -3,3 +3,4 @@
 /openspec
 *.pdb
 .DS_Store
+/release
